@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B44A3"/><stop offset=".55" stop-color="#141F5C"/><stop offset="1" stop-color="#070D2A"/>
+    </linearGradient>
+    <radialGradient id="glowO" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(330 30) scale(170)">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity=".8"/><stop offset=".5" stop-color="#FF7A00" stop-opacity=".2"/><stop offset="1" stop-color="#FF7A00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 200) scale(150)">
+      <stop offset="0" stop-color="#4C8DFF" stop-opacity=".65"/><stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8FB6FF" stop-opacity="0"/><stop offset=".5" stop-color="#8FB6FF" stop-opacity=".45"/><stop offset="1" stop-color="#8FB6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A4F9E"/><stop offset="1" stop-color="#0A143D"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4E6"/><stop offset="1" stop-color="#FFD3A6"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB15C"/><stop offset=".6" stop-color="#FF7A00"/><stop offset="1" stop-color="#C24D00"/>
+    </linearGradient>
+    <clipPath id="scr"><rect x="-42" y="-78" width="84" height="150" rx="14"/></clipPath>
+    <filter id="blur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="spark" d="M0 -10 C1.6 -2 2 -1.6 10 0 C2 1.6 1.6 2 0 10 C-1.6 2 -2 1.6 -10 0 C-2 -1.6 -1.6 -2 0 -10Z"/>
+    <path id="hrt" d="M0 14 C-18 2 -24 -6 -20 -14 C-16 -21 -6 -21 0 -13 C6 -21 16 -21 20 -14 C24 -6 18 2 0 14Z"/>
+  </defs>
+  <rect width="360" height="220" fill="url(#bg)"/>
+  <g stroke="#FFFFFF" stroke-opacity=".06" stroke-width="1">
+    <path d="M0 55H360M0 110H360M0 165H360M60 0V220M120 0V220M180 0V220M240 0V220M300 0V220"/>
+  </g>
+  <rect width="360" height="220" fill="url(#glowO)"/>
+  <rect width="360" height="220" fill="url(#glowB)"/>
+  <rect x="-40" y="100" width="460" height="30" fill="url(#streak)" transform="rotate(-30 180 110)" filter="url(#blur6)"/>
+  <path d="M10 120 C 60 80, 90 160, 150 120" fill="none" stroke="#8FB6FF" stroke-width="2.2" stroke-linecap="round" filter="url(#neon)" opacity=".9"/>
+  <ellipse cx="176" cy="204" rx="60" ry="9" fill="#000" opacity=".5" filter="url(#blur6)"/>
+  <g transform="translate(176 114) rotate(10)">
+    <rect x="-50" y="-86" width="100" height="168" rx="22" fill="#060C26" transform="translate(8 6)"/>
+    <rect x="-50" y="-86" width="100" height="168" rx="22" fill="url(#phone)"/>
+    <path d="M-36 -85.5 H30" stroke="#FFFFFF" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-42" y="-78" width="84" height="150" rx="14" fill="url(#screen)"/>
+    <g clip-path="url(#scr)">
+      <path d="M-42 -78 H42 V-50 H-42Z" fill="#0D2557"/>
+      <path d="M-42 -50 q7 12 14 0 q7 12 14 0 q7 12 14 0 q7 12 14 0 q7 12 14 0 q7 12 14 0 V-50Z" fill="#FF7A00"/>
+      <path d="M-35 -50 q0 0 0 0" stroke="none"/>
+      <g fill="#FFFFFF" opacity=".95">
+        <rect x="-35" y="-78" width="7" height="28"/><rect x="-21" y="-78" width="7" height="28"/><rect x="-7" y="-78" width="7" height="28"/>
+        <rect x="7" y="-78" width="7" height="28"/><rect x="21" y="-78" width="7" height="28"/><rect x="35" y="-78" width="7" height="28"/>
+      </g>
+      <path d="M-42 -78 H42 V-64 H-42Z" fill="#0D2557"/>
+      <rect x="-30" y="-24" width="60" height="58" rx="8" fill="#0D2557" opacity=".9"/>
+      <circle cx="0" cy="5" r="17" fill="#FFFFFF"/>
+      <path d="M-5 -4 L9 5 L-5 14Z" fill="#FF7A00" stroke="#FF7A00" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="-30" y="44" width="40" height="7" rx="3.5" fill="#0D2557" opacity=".75"/>
+      <rect x="-30" y="56" width="58" height="7" rx="3.5" fill="#0D2557" opacity=".35"/>
+    </g>
+    <rect x="-14" y="-80" width="28" height="6" rx="3" fill="#060C26"/>
+  </g>
+  <g transform="translate(262 72) rotate(12)" filter="url(#neon)">
+    <use href="#hrt" xlink:href="#hrt" fill="url(#heart)" transform="scale(1.35)"/>
+  </g>
+  <g transform="translate(262 72) rotate(12)">
+    <ellipse cx="-12" cy="-12" rx="6" ry="3.5" fill="#FFFFFF" opacity=".75" transform="rotate(-35 -12 -12)"/>
+  </g>
+  <g transform="translate(92 62) rotate(-10)">
+    <rect x="-30" y="-17" width="60" height="34" rx="17" fill="#081537" transform="translate(3 4)" opacity=".6"/>
+    <rect x="-30" y="-17" width="60" height="34" rx="17" fill="#FFFFFF"/>
+    <use href="#hrt" xlink:href="#hrt" fill="#FF7A00" transform="translate(-12 1) scale(.5)"/>
+    <rect x="0" y="-5" width="20" height="10" rx="5" fill="#0D2557"/>
+  </g>
+  <g transform="translate(300 160)">
+    <circle r="19" fill="#7A2E00" transform="translate(3 4)"/>
+    <circle r="19" fill="url(#heart)"/>
+    <circle r="13" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="2.5"/>
+    <path d="M-5 -9 H5 M0 -9 V9" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <use href="#spark" xlink:href="#spark" fill="#FFFFFF" transform="translate(60 170) scale(.9)"/>
+  <use href="#spark" xlink:href="#spark" fill="#FFD9AE" transform="translate(330 110) scale(.6)"/>
+  <use href="#spark" xlink:href="#spark" fill="#FFFFFF" opacity=".7" transform="translate(236 26) scale(.5)"/>
+</svg>

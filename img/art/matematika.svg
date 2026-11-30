@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF2FF"/><stop offset=".5" stop-color="#A9C7F4"/><stop offset="1" stop-color="#3D6FD9"/>
+    </linearGradient>
+    <radialGradient id="glowO" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 200) scale(170)">
+      <stop offset="0" stop-color="#FF7A00" stop-opacity=".55"/><stop offset="1" stop-color="#FF7A00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowW" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(70 40) scale(150)">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plusF" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB15C"/><stop offset=".55" stop-color="#FF7A00"/><stop offset="1" stop-color="#E25A00"/>
+    </linearGradient>
+    <linearGradient id="timesF" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A97FF"/><stop offset=".6" stop-color="#1F5FE0"/><stop offset="1" stop-color="#123A9C"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D2E1F8"/></linearGradient>
+    <linearGradient id="cubeL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9CFF0"/><stop offset="1" stop-color="#7D9AD6"/></linearGradient>
+    <linearGradient id="cubeR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F74FF"/><stop offset="1" stop-color="#0D2557"/></linearGradient>
+    <filter id="blur6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="neon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="plus" d="M-14 -46 H14 A6 6 0 0 1 20 -40 V-20 H40 A6 6 0 0 1 46 -14 V14 A6 6 0 0 1 40 20 H20 V40 A6 6 0 0 1 14 46 H-14 A6 6 0 0 1 -20 40 V20 H-40 A6 6 0 0 1 -46 14 V-14 A6 6 0 0 1 -40 -20 H-20 V-40 A6 6 0 0 1 -14 -46Z"/>
+    <path id="times" d="M-14 -46 H14 A6 6 0 0 1 20 -40 V-20 H40 A6 6 0 0 1 46 -14 V14 A6 6 0 0 1 40 20 H20 V40 A6 6 0 0 1 14 46 H-14 A6 6 0 0 1 -20 40 V20 H-40 A6 6 0 0 1 -46 14 V-14 A6 6 0 0 1 -40 -20 H-20 V-40 A6 6 0 0 1 -14 -46Z" transform="rotate(45)"/>
+    <path id="spark" d="M0 -10 C1.6 -2 2 -1.6 10 0 C2 1.6 1.6 2 0 10 C-1.6 2 -2 1.6 -10 0 C-2 -1.6 -1.6 -2 0 -10Z"/>
+  </defs>
+  <rect width="360" height="220" fill="url(#bg)"/>
+  <g stroke="#0D2557" stroke-opacity=".07" stroke-width="1">
+    <path d="M0 55H360M0 110H360M0 165H360M60 0V220M120 0V220M180 0V220M240 0V220M300 0V220"/>
+  </g>
+  <rect width="360" height="220" fill="url(#glowW)"/>
+  <rect width="360" height="220" fill="url(#glowO)"/>
+  <path d="M20 200 C 90 150, 120 210, 200 160 S 320 110, 350 40" fill="none" stroke="#FF7A00" stroke-width="2.4" stroke-linecap="round" filter="url(#neon)" opacity=".9"/>
+  <ellipse cx="120" cy="196" rx="62" ry="9" fill="#0D2557" opacity=".35" filter="url(#blur6)"/>
+  <ellipse cx="262" cy="186" rx="48" ry="8" fill="#0D2557" opacity=".35" filter="url(#blur6)"/>
+  <g transform="translate(118 112) rotate(-12) scale(1.05)">
+    <g fill="#9A3A00">
+      <use href="#plus" xlink:href="#plus" transform="translate(1 1)"/><use href="#plus" xlink:href="#plus" transform="translate(2 2)"/>
+      <use href="#plus" xlink:href="#plus" transform="translate(3 3)"/><use href="#plus" xlink:href="#plus" transform="translate(4 4)"/>
+      <use href="#plus" xlink:href="#plus" transform="translate(5 5)"/><use href="#plus" xlink:href="#plus" transform="translate(6 6)"/>
+      <use href="#plus" xlink:href="#plus" transform="translate(7 7)"/><use href="#plus" xlink:href="#plus" transform="translate(8 8)"/>
+      <use href="#plus" xlink:href="#plus" transform="translate(9 9)"/><use href="#plus" xlink:href="#plus" transform="translate(10 10)"/>
+    </g>
+    <use href="#plus" xlink:href="#plus" fill="url(#plusF)"/>
+    <path d="M-14 -40 H12" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+    <path d="M-40 -14 H-24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  </g>
+  <g transform="translate(262 120) scale(.72) rotate(8)">
+    <g fill="#081537">
+      <use href="#times" xlink:href="#times" transform="translate(1 1)"/><use href="#times" xlink:href="#times" transform="translate(2 2)"/>
+      <use href="#times" xlink:href="#times" transform="translate(3 3)"/><use href="#times" xlink:href="#times" transform="translate(4 4)"/>
+      <use href="#times" xlink:href="#times" transform="translate(5 5)"/><use href="#times" xlink:href="#times" transform="translate(6 6)"/>
+      <use href="#times" xlink:href="#times" transform="translate(7 7)"/><use href="#times" xlink:href="#times" transform="translate(8 8)"/>
+      <use href="#times" xlink:href="#times" transform="translate(9 9)"/><use href="#times" xlink:href="#times" transform="translate(10 10)"/>
+      <use href="#times" xlink:href="#times" transform="translate(11 11)"/><use href="#times" xlink:href="#times" transform="translate(12 12)"/>
+    </g>
+    <use href="#times" xlink:href="#times" fill="url(#timesF)"/>
+  </g>
+  <g transform="translate(210 50) scale(.9)">
+    <path d="M0 -26 L30 -10 L0 6 L-30 -10Z" fill="url(#cubeTop)"/>
+    <path d="M-30 -10 L0 6 V40 L-30 24Z" fill="url(#cubeL)"/>
+    <path d="M30 -10 L0 6 V40 L30 24Z" fill="url(#cubeR)"/>
+    <path d="M0 -26 L30 -10 L0 6 L-30 -10Z" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(320 96) rotate(-10)">
+    <rect x="-18" y="-12" width="36" height="9" rx="4.5" fill="#FF7A00"/>
+    <rect x="-18" y="4" width="36" height="9" rx="4.5" fill="#FF7A00"/>
+    <rect x="-14" y="-10.5" width="18" height="3" rx="1.5" fill="#FFFFFF" opacity=".6"/>
+  </g>
+  <use href="#spark" xlink:href="#spark" fill="#FFFFFF" transform="translate(44 70) scale(1.1)"/>
+  <use href="#spark" xlink:href="#spark" fill="#FFFFFF" transform="translate(196 186) scale(.7)"/>
+  <use href="#spark" xlink:href="#spark" fill="#FF7A00" opacity=".8" transform="translate(338 30) scale(.55)"/>
+</svg>
