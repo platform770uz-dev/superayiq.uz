@@ -3,18 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SUPER AYIQ — blogerlik + matematika, Farg‘ona · joy band qilish</title>
-<meta name="description" content="Farg‘onada 7–15 yoshli bolalar uchun blogerlik + matematika kursi. Raqamingizni qoldiring — joy band bo‘ladi, menejer qo‘ng‘iroq qiladi.">
+<title>Farg‘onada bolalar uchun blogerlik va matematika kursi — SUPER AYIQ</title>
+<meta name="description" content="7–15 yoshli bolalar uchun blogerlik + matematika kursi, Farg‘ona, Qirguli. Shanba va yakshanba 15:30, guruhda 10 tagacha bola. Raqamingizni qoldiring, menejer bog‘lanadi.">
 <meta name="theme-color" content="#060E24">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://superayiq.uz/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uz_UZ">
-<meta property="og:title" content="SUPER AYIQ — farzandingizga joy band qiling">
-<meta property="og:description" content="Blogerlik + matematika, 7–15 yosh, Farg‘ona. Raqamingizni qoldiring — joy band bo‘ladi.">
-<meta property="og:image" content="https://superayiq.uz/og.png">
+<meta property="og:site_name" content="SUPER AYIQ">
+<meta property="og:title" content="SUPER AYIQ — yosh blogerlar akademiyasi, Farg‘ona">
+<meta property="og:description" content="Dars xonasi, darslardan suratlar va video, narx va to‘lov. 7–15 yosh, Qirguli, shanba va yakshanba 15:30.">
+<meta property="og:image" content="https://superayiq.uz/og-3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:url" content="https://superayiq.uz/">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"EducationalOrganization","@id":"https://superayiq.uz/#org","name":"SUPER AYIQ","description":"Yosh blogerlar akademiyasi: 7–15 yoshli bolalar uchun blogerlik + matematika kursi","url":"https://superayiq.uz/","logo":"https://superayiq.uz/favicon.png","image":"https://superayiq.uz/og-3.jpg","telephone":"+998901818788","address":{"@type":"PostalAddress","addressCountry":"UZ","addressLocality":"Farg‘ona","streetAddress":"Qirguli"},"sameAs":["https://instagram.com/superayiq","https://t.me/myflowadmin","https://t.me/superayiq"]},
+{"@type":"Course","name":"Blogerlik + matematika","description":"Video olish va montaj, kamera oldida ravon nutq va matematika bitta kursda. Haftasiga 2 ta dars, 90 daqiqadan.","inLanguage":"uz","provider":{"@id":"https://superayiq.uz/#org"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"Onsite","courseWorkload":"PT3H","location":{"@type":"Place","name":"SUPER AYIQ","address":"Farg‘ona, Qirguli"}}}
+]}
+</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preload" href="fonts/archivo-black.woff" as="font" type="font/woff" crossorigin>
@@ -49,7 +58,8 @@
   color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--fon)}
+html{-webkit-text-size-adjust:100%;background:var(--fon);scroll-behavior:smooth}
+section[id]{scroll-margin-top:8px}
 body{margin:0;background:var(--fon);color:#fff;font:400 17px/1.5 var(--text);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -76,35 +86,37 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
 .brand{display:block}
 .brand img{height:38px;width:auto}
-.top-tel{display:inline-flex;align-items:center;gap:8px;padding:10px 0;font:600 15px/1 var(--text);text-decoration:none;color:var(--muz);font-variant-numeric:tabular-nums;white-space:nowrap}
-.top-tel .i{width:18px;height:18px;color:var(--olov)}
+.top-r{display:flex;align-items:center;gap:10px}
+.til{height:40px;padding:0 14px;border:1px solid rgba(185,207,240,.3);border-radius:999px;background:none;cursor:pointer;font:600 14px/1 var(--text);color:var(--muz)}
+.til:hover{border-color:var(--muz-2);color:#fff}
+.top-tel{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;padding:0;font:600 15px/1 var(--text);text-decoration:none;color:var(--muz);font-variant-numeric:tabular-nums;white-space:nowrap}
+.top-tel .i{width:22px;height:22px;color:var(--olov)}
 .top-tel:hover{color:#fff}
 
 /* birinchi ekran: sarlavha + bron kartasi */
-.hero{position:relative;padding:4px 0 56px;overflow:hidden;isolation:isolate}
+.hero{position:relative;padding:14px 0 24px;overflow:hidden;isolation:isolate}
 .nur{position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
 .nur-a{width:620px;height:620px;left:-300px;top:-260px;background:radial-gradient(circle,rgba(31,95,224,.5) 0%,rgba(31,95,224,.16) 38%,rgba(31,95,224,0) 68%);animation:suz-a 16s ease-in-out infinite alternate}
 .nur-b{width:480px;height:480px;right:-220px;top:240px;background:radial-gradient(circle,rgba(255,122,0,.3) 0%,rgba(255,122,0,.08) 40%,rgba(255,122,0,0) 68%);animation:suz-b 19s ease-in-out infinite alternate}
 @keyframes suz-a{to{transform:translate(120px,80px) scale(1.1)}}
 @keyframes suz-b{to{transform:translate(-100px,60px) scale(.9)}}
 .arvoh{position:absolute;z-index:-1;left:50%;top:24%;transform:translate(-50%,-50%);white-space:nowrap;font:400 clamp(90px,17vw,250px)/1 var(--display);letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(210,225,248,.07);pointer-events:none;user-select:none}
-.hero-in{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "card" "lead" "foto";gap:16px;max-width:640px}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "foto";gap:20px;max-width:640px}
 .hero-text{grid-area:text}
 .kicker{display:flex;flex-wrap:wrap;gap:2px 8px;font:600 13.5px/1.35 var(--text);color:var(--muz-2)}
 .kicker span+span::before{content:"·";margin-right:8px;color:var(--olov)}
-.hero h1{margin-top:8px;font:400 clamp(29px,8.2vw,60px)/1.06 var(--display);letter-spacing:-.015em;text-wrap:balance}
+.hero h1{margin-top:8px;font:400 clamp(26px,7.5vw,56px)/1.08 var(--display);letter-spacing:-.015em;text-wrap:balance}
 .hero h1 em{font-style:normal;color:var(--olov)}
-.lead{grid-area:lead;font-size:17px;color:var(--muz)}
-.lead strong{color:#fff;font-weight:600}
+.lead{margin-top:10px;font-size:16px;line-height:1.4;color:var(--muz)}
 
-.bron{grid-area:card;position:relative;scroll-margin-top:10px;padding:18px;border-radius:26px;background:linear-gradient(180deg,#132A61 0%,#0E1C42 100%);border:1px solid rgba(185,207,240,.22);box-shadow:0 30px 80px -36px rgba(31,95,224,.95),0 0 120px -40px rgba(255,122,0,.35)}
+.bron{position:relative;text-align:left;scroll-margin-top:10px;padding:18px;border-radius:26px;background:linear-gradient(180deg,#132A61 0%,#0E1C42 100%);border:1px solid rgba(185,207,240,.22);box-shadow:0 30px 80px -36px rgba(31,95,224,.95),0 0 120px -40px rgba(255,122,0,.35)}
 .narx-k{display:block;font-size:13.5px;color:var(--xira)}
 .narx-v{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
 .narx-v strong{font:400 27px/1.15 var(--display);letter-spacing:-.01em;white-space:nowrap}
 .narx-v s{font-size:16px;color:var(--xira);white-space:nowrap}
 /* −20% — «stiker» kartaning burchagida: tor ekranda narx satrini siqmaydi */
 .pill{position:absolute;top:-16px;right:16px;padding:8px 12px;border-radius:999px;font:400 18px/1 var(--display);color:var(--tun);background:var(--olov);box-shadow:0 10px 26px -8px rgba(255,122,0,.95);transform:rotate(4deg)}
-.hot{display:flex;align-items:center;gap:8px;margin:12px 0 14px;padding:9px 12px;border-radius:14px;font-size:14.5px;line-height:1.3;background:rgba(255,122,0,.1);border:1px solid rgba(255,122,0,.3)}
+.hot{display:flex;align-items:center;gap:8px;margin:10px 0 12px;padding:8px 12px;border-radius:14px;font-size:14px;line-height:1.3;color:var(--muz);background:rgba(255,122,0,.1);border:1px solid rgba(255,122,0,.3)}
 .hot b{color:#fff;font-weight:600}
 .hot .i{width:18px;height:18px;color:var(--olov);stroke-width:2.1}
 
@@ -121,7 +133,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .shake{animation:shake .42s var(--ease)}
 @keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
 
-.btn-main{width:100%;height:58px;margin-top:12px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;cursor:pointer;font:600 18px/1 var(--text);color:var(--tun);background:var(--olov);box-shadow:0 14px 34px -12px rgba(255,122,0,.95);transition:background .2s,transform .15s var(--ease)}
+.btn-main{text-decoration:none;width:100%;height:58px;margin-top:12px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;cursor:pointer;font:600 18px/1 var(--text);color:var(--tun);background:var(--olov);box-shadow:0 14px 34px -12px rgba(255,122,0,.95);transition:background .2s,transform .15s var(--ease)}
 .btn-main:hover{background:var(--olov-2)}
 .btn-main:active{transform:scale(.98)}
 .btn-main:disabled{cursor:default;opacity:.85}
@@ -131,6 +143,12 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .fine{display:flex;gap:8px;align-items:flex-start;margin:12px 2px 0;font-size:13.5px;line-height:1.4;color:var(--xira)}
 .fine .i{width:16px;height:16px;margin-top:1px}
 .fine.center{justify-content:center;text-align:center;margin-top:16px}
+
+.tg-link{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin:6px 0 -8px;font-weight:600;font-size:15.5px;color:var(--muz);text-decoration:none}
+.tg-link .i{color:#54B4F0}
+.tg-link:hover{color:#fff}
+.btn-tg{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;margin:0 0 16px;padding:0 16px;border-radius:999px;font:600 17px/1.2 var(--text);text-align:center;text-decoration:none;color:#fff;background:#1C7FC4}
+.btn-tg:hover{background:#2590D9}
 
 /* bron qilingandan keyin (o‘sha kartada) */
 .done-head{display:flex;align-items:center;gap:14px}
@@ -149,6 +167,10 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .done-line{display:flex;gap:10px;align-items:flex-start;margin:0 0 16px;font-size:15px;line-height:1.45;color:var(--muz)}
 .done-line .i{width:19px;height:19px;margin-top:1px;color:var(--olov)}
 .done-line b{color:#fff;font-weight:600}
+.keyin{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:12px;counter-reset:k}
+.keyin li{counter-increment:k;position:relative;min-height:28px;padding:2px 0 0 40px;font-size:15px;line-height:1.45;color:var(--muz)}
+.keyin li::before{content:counter(k);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:600 14px/1 var(--text);color:var(--olov);border:1.5px solid rgba(255,122,0,.6)}
+.keyin b{color:#fff;font-weight:600}
 .opt{font-weight:400;color:var(--xira)}
 .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .chip{height:46px;padding:0 4px;border:1.5px solid rgba(185,207,240,.3);border-radius:14px;cursor:pointer;font:600 16px var(--text);color:#fff;background:rgba(6,14,36,.4);transition:border-color .2s,background .2s,color .2s}
@@ -156,38 +178,78 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .chip:disabled{cursor:default;opacity:.6}
 
 .hero-foto{grid-area:foto;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:var(--tun);box-shadow:0 0 0 1px rgba(185,207,240,.18),0 30px 80px -40px rgba(31,95,224,.85)}
-.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .badge{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.2;color:#fff;background:rgba(6,14,36,.8)}
 .badge .i{width:15px;height:15px;color:var(--olov);stroke-width:2.2}
 
 /* bo‘limlar */
-.blok{position:relative;isolation:isolate;padding:64px 0}
+.blok{position:relative;isolation:isolate;padding:36px 0}
 .blok h2{font:400 clamp(28px,4.2vw,50px)/1.08 var(--display);letter-spacing:-.015em;text-wrap:balance}
 .intro{margin-top:12px;font-size:17px;color:var(--xira);max-width:36em}
 
 /* kurs: 4 ta karta */
-.kartalar{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:28px}
+.kartalar{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:20px}
 .karta{display:grid;grid-template-columns:100px minmax(0,1fr);gap:14px;align-items:center;padding:10px 14px 10px 10px;background:var(--yuza);border:1px solid var(--chiziq);border-radius:20px}
 .karta-art{border-radius:14px;overflow:hidden;aspect-ratio:360/220;background:var(--tun)}
 .karta-art img{width:100%;height:100%;object-fit:cover}
 .karta h3{font:400 18px/1.2 var(--display);letter-spacing:-.005em}
 .karta p{margin-top:5px;font-size:15px;line-height:1.45;color:var(--xira)}
-.kadrlar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hero-cta .btn{min-height:54px;flex:1 1 auto;padding:0 20px}
+/* markaz suratlari */
+.xona{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+.xona figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1;background:var(--tun)}
+.xona figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.xona img{width:100%;height:100%;object-fit:cover}
+/* dars bosqichlari */
+.qism{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;counter-reset:d}
+.qism li{counter-increment:d;position:relative}
+.qism img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:var(--pos,50% 30%);border-radius:20px;background:var(--tun)}
+.qism li::before{content:counter(d);position:absolute;left:10px;top:10px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:400 17px/1 var(--display);font-weight:700;font-synthesis:none;color:var(--tun);background:var(--olov)}
+.qism h3{margin-top:12px;font:400 18px/1.2 var(--display);letter-spacing:-.005em}
+.qism p{margin-top:5px;font-size:15px;line-height:1.4;color:var(--xira)}
+/* video va suratlar */
+.jonli{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:20px}
+.ekran{width:min(100%,340px);margin:0 auto;border-radius:30px;overflow:hidden;border:6px solid #132A61;background:var(--tun);box-shadow:0 0 0 1px rgba(185,207,240,.22),0 40px 90px -40px rgba(31,95,224,.95)}
+.ekran video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.kadrlar{display:flex;gap:10px;margin:0 -20px;padding:0 20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;scrollbar-width:none}
+.kadrlar::-webkit-scrollbar{display:none}
+.kadrlar figure{flex:0 0 62%;scroll-snap-align:start}
+.btn-tgk{width:100%;margin-top:16px;min-height:56px;color:#fff;background:#1C7FC4;white-space:normal;text-align:center;line-height:1.2}
+.btn-tgk:hover{background:#2590D9}
 .kadrlar figure{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:var(--tun)}
 .kadrlar img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 30%)}
-.kadrlar figcaption{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);padding:5px 10px;border-radius:999px;font-size:12.5px;font-weight:600;line-height:1.25;background:rgba(6,14,36,.8)}
+.kadrlar figcaption,.xona figcaption{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);padding:5px 10px;border-radius:999px;font-size:12.5px;font-weight:600;line-height:1.25;background:rgba(6,14,36,.8)}
 
 /* format */
-.faktlar{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.faktlar{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .faktlar li{padding:16px;border-radius:20px;background:var(--yuza);border:1px solid var(--chiziq)}
 .faktlar b{display:block;font:400 clamp(24px,3vw,34px)/1.1 var(--display);letter-spacing:-.01em;color:#fff}
-.faktlar span{display:block;margin-top:6px;font-size:14.5px;line-height:1.35;color:var(--xira)}
-.faktlar .hozir{background:rgba(255,122,0,.12);border-color:rgba(255,122,0,.4)}
-.faktlar .hozir b{color:var(--olov)}
+.faktlar li>span{display:block;margin-top:6px;font-size:14.5px;line-height:1.35;color:var(--xira)}
+.manzil{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;padding:18px;border-radius:20px;background:rgba(255,122,0,.1);border:1px solid rgba(255,122,0,.36)}
+.manzil b{display:block;font:400 22px/1.15 var(--display);letter-spacing:-.01em}
+.manzil span{display:block;margin-top:5px;font-size:15.5px;color:var(--muz)}
+.manzil .btn{flex:1 0 auto}
+
+/* qanday boshlanadi */
+.yol{list-style:none;padding:0;margin-top:20px;display:grid;gap:12px;counter-reset:y}
+.yol li{counter-increment:y;position:relative;padding:18px 18px 18px 68px;border-radius:20px;background:var(--yuza);border:1px solid var(--chiziq)}
+.yol li::before{content:counter(y);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:400 18px/1 var(--display);color:var(--tun);background:var(--olov)}
+.yol h3{font:600 18px/1.3 var(--text)}
+.yol p{margin-top:4px;font-size:15.5px;line-height:1.45;color:var(--xira)}
+
+/* savol-javob */
+.savollar{margin-top:20px;border-top:1px solid var(--chiziq)}
+.savollar details{border-bottom:1px solid var(--chiziq)}
+.savollar summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;cursor:pointer;list-style:none;font:600 17.5px/1.35 var(--text)}
+.savollar summary::-webkit-details-marker{display:none}
+.savollar summary::after{content:"";flex:none;width:10px;height:10px;margin:-5px 4px 0 0;border-right:2.5px solid var(--olov);border-bottom:2.5px solid var(--olov);transform:rotate(45deg);transition:transform .2s}
+.savollar details[open] summary::after{margin-top:5px;transform:rotate(-135deg)}
+.savollar p{padding:0 32px 20px 0;font-size:16.5px;line-height:1.55;color:var(--muz)}
 
 /* tanlov va tangalar */
 .tanlov::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 45% at 50% 38%,rgba(31,95,224,.18),rgba(31,95,224,0) 72%)}
-.qadamlar{list-style:none;padding:0;margin-top:28px;display:grid;gap:12px;counter-reset:q}
+.qadamlar{list-style:none;padding:0;margin-top:20px;display:grid;gap:12px;counter-reset:q}
 .qadamlar li{counter-increment:q;display:grid;grid-template-columns:56px minmax(0,1fr);gap:2px 14px;align-items:start;padding:16px;border-radius:20px;background:var(--yuza);border:1px solid var(--chiziq)}
 .qadamlar img{grid-row:span 2;width:56px;height:56px}
 .qadamlar h3{font:600 18px/1.3 var(--text)}
@@ -206,7 +268,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .incl li::before{content:"";position:absolute;left:3px;top:.38em;width:13px;height:7px;border-left:3px solid var(--olov);border-bottom:3px solid var(--olov);transform:rotate(-45deg)}
 .narx-sum{position:relative;z-index:1}
 .price-sum{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px}
-.price-sum .num{font:400 clamp(48px,13vw,104px)/.95 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.price-sum .num{font:400 clamp(48px,13vw,84px)/.95 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .price-sum .cur{font:400 clamp(24px,5vw,36px)/1 var(--display);color:var(--olov)}
 .price-note{margin-top:10px;font-size:17px;color:var(--muz)}
 .price-note b{color:#fff}
@@ -214,9 +276,20 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .narx-timer b{color:#fff}
 .narx-sum .btn-main{margin-top:22px}
 
+.narx-kurs{margin-top:18px;font-size:16px;font-weight:600;color:var(--muz)}
+.boshla{position:relative;z-index:1;padding:22px 18px;border-radius:22px;background:rgba(6,14,36,.62);border:1px solid rgba(255,122,0,.45)}
+.boshla h3{font:400 24px/1.2 var(--display);letter-spacing:-.01em}
+.boshla h3 b{font-weight:400;color:var(--olov);white-space:nowrap}
+.boshla .incl{margin-top:14px;gap:10px}
+.boshla .incl li{font-size:16px}
+.boshla .btn-main{margin-top:18px}
+.boshla .btn-main .i{width:22px;height:22px}
+
 /* aloqa */
+.aloqa-in{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.bron-t{margin:0 0 14px;font:400 21px/1.2 var(--display);letter-spacing:-.005em}
 .aloqa::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 60% at 50% 100%,rgba(255,122,0,.16),rgba(255,122,0,0) 70%),radial-gradient(60% 60% at 50% 30%,rgba(31,95,224,.2),rgba(31,95,224,0) 70%)}
-.big-phone{display:inline-block;margin-top:28px;white-space:nowrap;font:400 clamp(26px,7vw,80px)/1.05 var(--display);letter-spacing:-.015em;text-decoration:none;font-variant-numeric:tabular-nums;border-bottom:4px solid var(--olov);padding-bottom:6px}
+.big-phone{display:inline-block;margin-top:20px;white-space:nowrap;font:400 clamp(26px,7vw,80px)/1.05 var(--display);letter-spacing:-.015em;text-decoration:none;font-variant-numeric:tabular-nums;border-bottom:4px solid var(--olov);padding-bottom:6px}
 .big-phone:hover{color:var(--muz)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 17px/1 var(--text);text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s}
 .btn .i{width:20px;height:20px}
@@ -224,7 +297,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .btn-olov:hover{background:var(--olov-2)}
 .btn-chiziq{border:1px solid rgba(185,207,240,.3);color:#fff;background:rgba(14,28,66,.6)}
 .btn-chiziq:hover{border-color:var(--muz-2)}
-.aloqa-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.aloqa-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .addr{display:flex;align-items:center;gap:8px;margin-top:22px;font-size:17px;color:var(--xira)}
 .addr .i{color:var(--olov)}
 .site-foot .foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-top:24px;padding-bottom:calc(112px + env(safe-area-inset-bottom));border-top:1px solid var(--chiziq);font-size:14.5px;color:var(--xira)}
@@ -234,7 +307,14 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(6,14,36,.95);border-top:1px solid var(--chiziq);box-shadow:0 -12px 40px -12px rgba(0,0,0,.6);animation:bar-in .3s var(--ease) both}
 @keyframes bar-in{from{transform:translateY(100%)}to{transform:none}}
 .bar-note{max-width:560px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;font-weight:600;color:#FFC48A}
-.bar .btn-main{display:flex;max-width:560px;margin:0 auto;height:52px}
+.bar-in{display:flex;gap:10px;max-width:560px;margin:0 auto}
+.bar .btn-main{display:flex;margin:0;height:52px}
+.bar-tg{flex:none;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;color:#fff;background:#1C7FC4}
+.bar-tg .i{width:24px;height:24px}
+/* kirillda sarlavha shrifti yo‘q (Archivo Black faqat lotin) — tizimning qalin shrifti */
+html[lang="uz-Cyrl"]{--display:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;--text:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.boshla h3 b,.faktlar b,.manzil b,.num,.cur,.narx-v strong,.pill,.done-title,.gain){font-weight:800}
+@media (max-width:519px){.top-tel span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.top-tel{border:1px solid rgba(255,122,0,.5);border-radius:50%}}
 
 /* planshet va kompyuter */
 @media (min-width:600px){
@@ -242,45 +322,67 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
   .qadamlar{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (min-width:720px){
-  .kadrlar{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
-  .faktlar{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .bar{display:none}
+  .xona{grid-template-columns:1.33fr 1fr 1.33fr;gap:16px}
+  .xona figure,.xona figure:first-child{grid-column:auto;aspect-ratio:auto;height:clamp(220px,27vw,330px)}
+  .qism{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .jonli{grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:center}
+  .jonli:has(.ekran[hidden]){grid-template-columns:minmax(0,1fr)}
+  .jonli:has(.ekran[hidden]) .kadrlar{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .jonli:has(.ekran[hidden]) .btn-tgk{width:auto;padding:0 32px;margin:20px auto 0;display:flex;max-width:420px}
+  .kadrlar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0;padding:0;overflow:visible}
 }
 @media (min-width:980px){
   .wrap{padding:0 28px}
   .top-in{height:78px}
   .brand img{height:50px}
   .top-tel{font-size:17px}
-  .hero{padding:32px 0 96px}
-  .hero-in{max-width:none;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"text card" "lead card" "foto card";grid-template-rows:auto auto 1fr;column-gap:56px;row-gap:20px;align-items:start}
+  .hero{padding:28px 0 64px}
+  .hero-in{max-width:1200px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"text foto";column-gap:56px;align-items:center}
   .hero h1{margin-top:12px}
-  .lead{font-size:19px;max-width:32em}
+  .lead{margin-top:16px;font-size:20px;max-width:30em}
   .bron{padding:28px}
-  .hero-foto{aspect-ratio:16/9;margin-top:8px}
+  .hero-foto{aspect-ratio:4/3}
   .nur-a{width:900px;height:900px;left:-260px;top:-300px}
   .nur-b{width:640px;height:640px;right:-120px;top:120px}
   .arvoh{top:50%}
-  .blok{padding:100px 0}
+  .blok{padding:64px 0}
   .blok h2{text-align:center;max-width:18em;margin:0 auto}
   .intro{margin:16px auto 0;text-align:center;font-size:20px}
-  .kartalar{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:48px}
+  .kartalar{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
   .karta{display:flex;flex-direction:column;align-items:stretch;padding:10px 10px 24px}
   .karta h3{margin:20px 12px 0;font-size:21px}
   .karta p{margin:8px 12px 0;font-size:16px}
-  .faktlar{margin-top:48px;gap:20px}
+  .faktlar{margin-top:36px;gap:20px}
+  .faktlar{grid-template-columns:repeat(4,minmax(0,1fr))}
   .faktlar li{padding:24px}
-  .qadamlar{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:48px}
+  .manzil{padding:24px 28px;margin-top:20px}
+  .manzil b{font-size:28px}
+  .manzil .btn{flex:none}
+  .yol{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+  .yol li{padding:76px 24px 26px}
+  .yol li::before{left:24px;top:24px}
+  .yol h3{font-size:20px}
+  .savollar{max-width:820px;margin:36px auto 0}
+  .qadamlar{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
   .qadamlar li{display:flex;flex-direction:column;padding:24px}
   .qadamlar img{width:72px;height:72px;margin-bottom:16px}
   .qadamlar h3{font-size:20px}
   .qadamlar p{margin-top:8px;font-size:16px}
   .tanga{max-width:820px;margin:24px auto 0;padding:22px 26px}
   .tanga p{font-size:17px}
+  .site-foot .foot{padding-bottom:40px}
   .narx-panel{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:56px}
   .blok .narx-panel h2{text-align:left;margin:0}
   .narx-sum .btn-main{width:auto;padding:0 34px}
-  .aloqa{text-align:center}
-  .aloqa .intro{margin-left:auto;margin-right:auto}
-  .aloqa-links,.addr{justify-content:center}
+  .aloqa-in{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+  .aloqa h2,.aloqa .intro{text-align:left;margin-left:0}
+  .big-phone{font-size:clamp(40px,4.4vw,60px)}
+  .xona,.qism,.jonli{margin-top:36px}
+  .jonli{grid-template-columns:minmax(0,360px) minmax(0,560px);justify-content:center;gap:56px}
+  .qism h3{font-size:21px}.qism p{font-size:16px}
+  .hero-cta .btn{flex:none;padding:0 28px}
+  .boshla{padding:32px}
   .bar .btn-main{width:100%}
 }
 @media (prefers-reduced-motion:reduce){
@@ -291,28 +393,35 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.3"/><path d="M3 19.5a6 6 0 0 1 12 0"/><path d="M15.5 5.4a3.3 3.3 0 0 1 0 6.2M17.5 14.2a6 6 0 0 1 3.5 5.3"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3.5 8.5v-1a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v1a3.5 3.5 0 0 0 0 7v1a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-1a3.5 3.5 0 0 0 0-7z"/><path d="M14 9v6"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.6 16.6 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11a7 7 0 1 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M20.8 4.2 3.2 11.1l5.3 2 2 6.1 2.9-3.6 4.6 3.4z"/><path d="M8.5 13.1 17 7.6l-6.5 7"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4.5 3.5 7v12.5L9 17l6 2.5 5.5-2.5V4.5L15 7z"/><path d="M9 4.5V17M15 7v12.5"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7h.01"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
 </svg>
-<a class="skip" href="#phone">Raqam qoldirishga o‘tish</a>
+<a class="skip" href="#tolov">Narx va to‘lovga o‘tish</a>
 
 <div class="demo" id="demo" hidden>Demo · arizalar yuborilmaydi</div>
 
-<!-- Taqchillik — faqat haqiqat: taymer config.aksiyalar dagi haqiqiy sanagacha sanaydi,
-     joylar — config.qolganJoy (haqiqiy son), aks holda «Guruhda atigi 10 ta joy» (config.guruh). -->
+<!-- Taymer faqat haqiqiy sanaga sanaydi: config.aksiyalar. -->
 <p class="urgent">
   <span class="dot" aria-hidden="true"></span>
-  <span data-when-offer="on" hidden>Chegirma tugashiga <b class="t" role="timer" data-timer></b> qoldi</span>
-  <span data-when-offer="off" data-bind="lenta">Guruhda atigi 10 ta joy · hozir qo‘shilish mumkin</span>
+  <span data-when-offer="on" hidden><span>Birinchi oy</span> <b class="t" data-bind="narxShown"></b> · <b class="t" role="timer" data-timer></b> <span>qoldi</span></span>
+  <span data-when-offer="off">Joriy guruhga hozir qo‘shilish mumkin</span>
 </p>
 
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="./" aria-label="SUPER AYIQ — bosh sahifa"><img src="logo-dark.svg" alt="SUPER AYIQ" width="133" height="52"></a>
-    <a class="top-tel" href="tel:+998901818788" data-tel><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span data-bind="telefon">+998 90 181 87 88</span></a>
+    <div class="top-r">
+      <button type="button" class="til" id="til" data-raw>Кирилл</button>
+      <a class="top-tel" href="tel:+998901818788" data-tel aria-label="Qo‘ng‘iroq qilish"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span data-bind="telefon">+998 90 181 87 88</span></a>
+    </div>
   </div>
 </header>
 
@@ -323,76 +432,79 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     <div class="arvoh" aria-hidden="true">SUPER AYIQ</div>
     <div class="wrap hero-in">
       <div class="hero-text">
-        <p class="kicker"><span>Blogerlik + matematika</span><span>7–15 yosh</span><span>Farg‘ona</span></p>
-        <h1 id="h-hero">Farzandingizga joy band qiling<span data-when-offer="on"> — <em>birinchi oy <span data-bind="dMinus">−20%</span></em></span></h1>
-      </div>
-
-      <!-- Bron kartasi: narx, joylar, telefon, tugma. Bron qilingach — shu yerda bron raqami. -->
-      <div class="bron" id="bron">
-        <div id="form-view">
-          <span class="pill" data-bind="dMinus" data-when-offer="on">−20%</span>
-          <div class="narx-top" data-row="narx">
-            <span class="narx-k" data-bind="narxLabel">Birinchi oy · chegirma 1-martgacha</span>
-            <div class="narx-v"><strong data-bind="narxShown">480 000 so‘m</strong><s data-bind="narxOld" data-when-offer="on">600 000</s></div>
-          </div>
-          <p class="hot" data-row="joylar"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><b data-bind="joylar">Guruhda atigi 10 ta joy</b></p>
-          <form id="bron-form" novalidate onsubmit="return false">
-            <label class="field-label" for="phone">Telefon raqamingiz</label>
-            <div class="phone">
-              <span class="cc">+998</span>
-              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="90 123 45 67" aria-invalid="false" aria-describedby="form-error">
-            </div>
-            <input type="text" id="hp" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <p id="form-error" class="error" role="alert" hidden></p>
-            <button type="submit" class="btn-main" id="btn-bron"><span class="spinner" hidden></span><span>Joy band qilish</span><span class="gain" data-bind="dMinus" data-when-offer="on">−20%</span></button>
-            <p class="fine"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><span>Hozir to‘lov shart emas. Menejer qo‘ng‘iroq qilib, guruh vaqtini aytadi.</span></p>
-          </form>
-          <noscript><p class="error">Joy band qilish uchun brauzerda JavaScript yoqilgan bo‘lishi kerak. Yoki qo‘ng‘iroq qiling: +998 90 181 87 88</p></noscript>
-        </div>
-
-        <div id="done-view" hidden>
-          <div class="done-head">
-            <span class="done-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-            <div>
-              <h2 id="t-done" class="done-title">Joy band qilindi</h2>
-              <p class="done-sub"><span data-when-mine="on">Chegirmangiz — <b data-bind="dMy">20%</b>, birinchi oy uchun</span><span data-when-mine="off" hidden>Joyingiz saqlab qo‘yildi</span></p>
-            </div>
-          </div>
-          <div class="ticket">
-            <div><span>Bron raqami</span><b class="code" data-bind="code"></b></div>
-            <div data-row="narx"><span data-bind="narxMyLabel">Birinchi oy</span><b data-bind="narxMy"></b></div>
-            <div class="wide"><span>Telefon</span><b data-bind="phone"></b></div>
-          </div>
-          <p class="done-line"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span><b>Menejer qo‘ng‘iroq qiladi</b> — ish vaqtida: <span data-bind="ishVaqti">dushanba–shanba, 13:00–19:00</span>. Guruh vaqtini va to‘lovni kelishib oladi.</span></p>
-          <!-- Yosh — bron qilingandan keyin va ixtiyoriy: birinchi ekranda faqat telefon. -->
-          <p class="field-label" id="age-label">Farzandingiz necha yoshda? <span class="opt">(ixtiyoriy)</span></p>
-          <div class="chips" id="age" role="group" aria-labelledby="age-label"></div>
-          <p class="fine" id="age-status" role="status" hidden></p>
-          <p class="fine center">Chegirmani unutmaslik uchun bu sahifani skrinshot qilib qo‘ying.</p>
+        <p class="kicker"><span>7–15 yosh</span><span>Farg‘ona, Qirguli</span></p>
+        <h1 id="h-hero">Farzandingiz video ko‘rib o‘tirmasin, <em>o‘zi yaratsin</em></h1>
+        <p class="lead">Blogerlik + matematika kursi: video olish, kamera oldida ravon gapirish va maktab matematikasi bir joyda.</p>
+        <div class="hero-cta" id="hero-cta">
+          <a class="btn btn-olov" href="#tolov"><span>Kursga yozilish</span></a>
+          <a class="btn btn-chiziq" href="#darslar"><span>Darslarni ko‘rish</span></a>
         </div>
       </div>
-
-      <p class="lead"><strong>Bu yerda o‘qish — o‘yin.</strong> Farzandingiz video olishni, kamera oldida ravon gapirishni va matematikani o‘rganadi. Har hafta — yangi mavzu va tanlov.</p>
 
       <figure class="hero-foto">
-        <img src="img/markaz.jpg" width="900" height="900" decoding="async" alt="Akademiya hovlisida intervyu: boshlovchi va o‘quvchi bola">
-        <figcaption class="badge"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Farg‘ona · akademiyadan kadr</figcaption>
+        <img src="img/guruh.webp" srcset="img/guruh-640.webp 640w, img/guruh.webp 960w" sizes="(min-width:980px) 600px, 92vw" width="960" height="720" decoding="async" fetchpriority="high" alt="Kurs o‘quvchilari akademiya hovlisida, video oldidan">
+        <figcaption class="badge"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><span>Bizning o‘quvchilar</span></figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="blok" id="xona" aria-labelledby="h-xona">
+    <div class="wrap">
+      <h2 id="h-xona">Farzandingiz shu yerda o‘qiydi</h2>
+      <p class="intro">Darslar Qirgulida, Ruxsor TV yonidagi markazda o‘tadi.</p>
+      <div class="xona">
+        <figure><img src="img/xona.webp" width="777" height="583" loading="lazy" decoding="async" alt="Dars xonasi: uzun stol, kompyuter, bolalar yozma mashq bajarmoqda"><figcaption>Dars xonasi</figcaption></figure>
+        <figure><img src="img/xona-stol.webp" width="640" height="640" loading="lazy" decoding="async" alt="Ikki o‘quvchi qiz stolda yozma mashq bajarmoqda"><figcaption>Yozma mashq stoli</figcaption></figure>
+        <figure><img src="img/markaz-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Hovlida intervyu: boshlovchi va o‘quvchi bola"><figcaption>Hovli: suratga olish joyi</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="blok" id="darslar" aria-labelledby="h-darslar">
+    <div class="wrap">
+      <h2 id="h-darslar">Dars qanday o‘tadi</h2>
+      <p class="intro">90 daqiqa: yozamiz, hisoblaymiz, gapiramiz va suratga olamiz.</p>
+      <ol class="qism">
+        <li><img src="img/yozma-topshiriq.webp" width="480" height="640" loading="lazy" decoding="async" alt="O‘quvchi qiz daftarga yozmoqda" style="--pos:45% 40%"><h3>Uy vazifasi</h3><p>Birga ko‘rib chiqamiz, har bir bola aniq maslahat oladi.</p></li>
+        <li><img src="img/doska.webp" width="560" height="702" loading="lazy" decoding="async" alt="O‘quvchi doskada tenglama yechmoqda" style="--pos:30% 60%"><h3>Matematika</h3><p>Bloger hayotidan misollar va maktab mavzulari.</p></li>
+        <li><img src="img/kamera.webp" width="560" height="747" loading="lazy" decoding="async" alt="O‘quvchi qiz kamera oldida gapirmoqda" style="--pos:50% 20%"><h3>Kamera oldida</h3><p>Mavzuni bolalar o‘zi tanlaydi, birga video olamiz.</p></li>
+        <li><img src="img/mikrofon.webp" width="528" height="703" loading="lazy" decoding="async" alt="O‘quvchi mikrofon bilan gapirmoqda" style="--pos:50% 40%"><h3>Taqdimot</h3><p>O‘z ishini ko‘rsatadi va uni sotishni mashq qiladi.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="blok" id="kadrlar" aria-labelledby="h-kadrlar">
+    <div class="wrap">
+      <h2 id="h-kadrlar">Darsdan jonli kadrlar</h2>
+      <div class="jonli">
+        <div class="ekran" data-video hidden>
+          <video controls playsinline preload="none" width="720" height="1280" aria-label="Darsdan jonli kadrlar, 23 soniyalik video"></video>
+        </div>
+        <div class="jonli-r">
+          <div class="kadrlar" tabindex="0" role="group" aria-label="Darslardan suratlar">
+            <figure><img src="img/tez-aytish.webp" width="480" height="640" loading="lazy" decoding="async" alt="O‘quvchi telefondan tez aytishni o‘qimoqda" style="--pos:50% 25%"><figcaption>Tez aytish</figcaption></figure>
+            <figure><img src="img/kurtka.webp" width="520" height="693" loading="lazy" decoding="async" alt="O‘quvchi kamera oldida o‘zini tanishtirmoqda" style="--pos:50% 20%"><figcaption>Kamera mashqi</figcaption></figure>
+            <figure><img src="img/dars.webp" width="480" height="640" loading="lazy" decoding="async" alt="O‘quvchi darsda telefonda ishlamoqda" style="--pos:50% 25%"><figcaption>Montaj telefonda</figcaption></figure>
+            <figure><img src="img/jilet.webp" width="520" height="693" loading="lazy" decoding="async" alt="O‘quvchi mikrofon bilan matn aytmoqda" style="--pos:50% 15%"><figcaption>Matnni aytish</figcaption></figure>
+          </div>
+          <a class="btn btn-tgk" data-kanal href="#" hidden><svg class="i" aria-hidden="true"><use href="#i-tg"/></svg><span>Telegram kanalimizda ko‘proq</span></a>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="blok" id="kurs" aria-labelledby="h-kurs">
     <div class="wrap">
-      <h2 id="h-kurs">Blogerlik + matematika</h2>
-      <p class="intro">Bizda bolalar blogerlik bilan birga matematikani ham o‘rganishadi — bitta kursda, bir-biri bilan bog‘langan holda.</p>
+      <h2 id="h-kurs">Farzandingiz nimalarni o‘rganadi</h2>
+      <p class="intro">Blogerlik va matematika bitta kursda, bir-biriga bog‘langan holda.</p>
       <div class="kartalar">
         <article class="karta">
           <div class="karta-art"><img src="img/art/kamera.svg" alt="" width="360" height="220" loading="lazy"></div>
-          <div><h3>Video olish va montaj</h3><p>Haqiqiy mahalliy bizneslar misolida video olish va montaj qilish.</p></div>
+          <div><h3>Video olish va montaj</h3><p>O‘zi o‘ylab topadi, suratga oladi va montaj qiladi. Mashqlar haqiqiy mahalliy bizneslar misolida.</p></div>
         </article>
         <article class="karta">
           <div class="karta-art"><img src="img/art/mikrofon.svg" alt="" width="360" height="220" loading="lazy"></div>
-          <div><h3>Nutq: tez aytish</h3><p>Nutqni ravonlashtirish uchun maxsus ilovamizda tez aytish mashqlari.</p></div>
+          <div><h3>Ravon nutq</h3><p>Kamera va guruh oldida gapiradi. Nutqini maxsus ilovamizdagi tez aytishlar bilan mashq qiladi.</p></div>
         </article>
         <article class="karta">
           <div class="karta-art"><img src="img/art/matematika.svg" alt="" width="360" height="220" loading="lazy"></div>
@@ -400,29 +512,25 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
         </article>
         <article class="karta">
           <div class="karta-art"><img src="img/art/kontent.svg" alt="" width="360" height="220" loading="lazy"></div>
-          <div><h3>Bizneslar uchun kontent</h3><p>Akademiyada bolalar mahalliy bizneslar uchun kontent tayyorlashadi.</p></div>
+          <div><h3>Bizneslar uchun kontent</h3><p>Bolalar mahalliy bizneslar uchun haqiqiy kontent tayyorlashadi.</p></div>
         </article>
-      </div>
-      <div class="kadrlar">
-        <figure><img src="img/tez-aytish.jpg" width="600" height="800" loading="lazy" decoding="async" alt="O‘quvchi telefondan tez aytishni o‘qimoqda" style="--pos:50% 25%"><figcaption>Tez aytish mashqi</figcaption></figure>
-        <figure><img src="img/yozma-topshiriq.jpg" width="600" height="800" loading="lazy" decoding="async" alt="O‘quvchi qiz yozma topshiriq bajarmoqda" style="--pos:45% 40%"><figcaption>Yozma topshiriq</figcaption></figure>
-        <figure><img src="img/dars.jpg" width="600" height="800" loading="lazy" decoding="async" alt="O‘quvchi darsda telefonda ishlamoqda" style="--pos:50% 25%"><figcaption>Montaj telefonda</figcaption></figure>
-        <figure><img src="img/ilova.jpg" width="600" height="585" loading="lazy" decoding="async" alt="Ilovada tez aytish mashqi: «Cho‘ri chayilgan choynakka choyni chamalab soldi»" style="--pos:8% 50%"><figcaption>Tez aytish ilovasi</figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="blok" id="format" aria-labelledby="h-format">
     <div class="wrap">
-      <h2 id="h-format">Darslar qanday o‘tadi</h2>
+      <h2 id="h-format">Darslar qachon va qayerda</h2>
       <ul class="faktlar">
-        <li><b>7–15</b><span>yoshdagi bolalar uchun</span></li>
-        <li><b>2 × 90</b><span>daqiqa: haftasiga 2 ta dars, oyiga 8 ta</span></li>
-        <li><b>10</b><span>nafargacha bola bir guruhda</span></li>
-        <li><b>Oflayn</b><span>Farg‘ona, Qirguli</span></li>
-        <li><b>3 oy</b><span>har mavsum, tanaffussiz</span></li>
-        <li class="hozir"><b>Hozir</b><span>qo‘shilish mumkin — joriy guruhlarga</span></li>
+        <li><b data-bind="darsVaqti">15:30</b><span data-bind="darsKunlari">Shanba va yakshanba</span></li>
+        <li><b>90 daqiqa</b><span>har bir dars, oyiga <span data-bind="darslar">8</span> ta</span></li>
+        <li><b><span data-bind="guruh">10</span> tagacha</b><span>bola bir guruhda</span></li>
+        <li><b>Jonli dars</b><span>markazda, tengdoshlari bilan</span></li>
       </ul>
+      <div class="manzil">
+        <div><b>Farg‘ona, Qirguli</b><span>Mo‘ljal: Ruxsor TV yonida</span></div>
+        <a class="btn btn-chiziq" data-map href="#" hidden><svg class="i" aria-hidden="true"><use href="#i-map"/></svg><span>Xaritada ko‘rish</span></a>
+      </div>
     </div>
   </section>
 
@@ -443,39 +551,106 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     </div>
   </section>
 
-  <section class="blok" id="narx" aria-labelledby="h-narx">
+  <section class="blok" id="savollar" aria-labelledby="h-savollar">
     <div class="wrap">
-      <div class="narx-panel">
-        <div>
-          <h2 id="h-narx">Kurs narxi</h2>
-          <ul class="incl">
-            <li>Haftasiga 2 ta dars, 90 daqiqadan</li>
-            <li>Har hafta tanlov — qo‘shimcha to‘lovsiz</li>
-            <li>Guruhda 10 nafargacha bola</li>
-            <li>Hozir to‘lov shart emas: avval menejer qo‘ng‘iroq qiladi</li>
-          </ul>
-        </div>
-        <div class="narx-sum">
-          <p class="price-sum"><span class="num" data-bind="narxShownNum">480 000</span><span class="cur">so‘m</span></p>
-          <p class="price-note" data-when-offer="on">birinchi oy, <b><span data-bind="dMax">20%</span> chegirma</b> bilan. Keyingi oylar — <span data-bind="narx">600 000 so‘m</span>.</p>
-          <p class="price-note" data-when-offer="off" hidden>oyiga</p>
-          <p class="narx-timer" data-when-offer="on"><span>Chegirma tugashiga</span><b class="t" data-timer></b></p>
-          <button type="button" class="btn-main" data-go="bron"><span>Joy band qilish</span><span class="gain" data-bind="dMinus" data-when-offer="on">−20%</span></button>
-        </div>
+      <h2 id="h-savollar">Ota-onalar ko‘p so‘raydi</h2>
+      <div class="savollar">
+        <details open><summary>Farzandim shundoq ham telefondan chiqmaydi. Battar bo‘lmaydimi?</summary><p>Bizda telefon ko‘ngilochar narsa emas, ish quroli. Bola boshqalarning videolarini aylantirib o‘tirmaydi: o‘zi o‘ylab topadi, suratga oladi, natijani hisoblaydi. Darslar esa markazda, guruhda, jonli o‘tadi.</p></details>
+        <details><summary>Bloger bo‘lmasa ham foydasi bormi?</summary><p>Ha. Asosiysi bloger kasbi emas, hamma joyda kerak bo‘ladigan ko‘nikmalar: ishonch bilan gapirish, boshlagan ishini oxiriga yetkazish va matematikani amalda qo‘llash.</p></details>
+        <details><summary>Farzandim uyatchan. Qiynalmaydimi?</summary><p>Guruh kichik: <span data-bind="guruh">10</span> tagacha bola. Bolalar kamera va guruh oldida muntazam gapiradi, tez aytishlarni esa ilovada mashq qiladi. Ishonch amaliyot bilan keladi.</p></details>
+        <details data-row="bron"><summary><span><span data-bind="bron"></span> <span>nima uchun?</span></span></summary><p>Ichida 30 kunlik onlayn mashqlar va markazda 1 ta sinov darsi bor.<span data-when-bron="on" hidden> <span>Shu muddatda to‘lasangiz, bu pul birinchi oyga ham kiradi: birinchi oy</span> <span data-bind="narxShown"></span>, <span>qolgan</span> <span data-bind="qolgan"></span> <span>darsga kelganda to‘lanadi.</span></span></p></details>
+        <details><summary>Kurs boshlangan bo‘lsa, qo‘shilsa bo‘ladimi?</summary><p>Ha, joriy guruhga hozir qo‘shilish mumkin. O‘qish 3 oylik mavsumlarga bo‘lingan va tanaffussiz davom etadi.</p></details>
       </div>
     </div>
   </section>
 
   <section class="blok aloqa" id="aloqa" aria-labelledby="h-aloqa">
-    <div class="wrap">
-      <h2 id="h-aloqa">Savollaringiz bormi?</h2>
-      <p class="intro">Qo‘ng‘iroq qiling yoki Instagram’da yozing. Menejerlar ish vaqti: <span data-bind="ishVaqti">dushanba–shanba, 13:00–19:00</span>.</p>
+    <div class="wrap aloqa-in">
+      <div class="aloqa-l">
+      <h2 id="h-aloqa">Yana savolingiz bormi?</h2>
+      <p class="intro">Telegram’da yozing yoki qo‘ng‘iroq qiling. Menejerlar ish vaqti: <span data-bind="ishVaqti">dushanba–shanba, 13:00–19:00</span>.</p>
       <a class="big-phone" href="tel:+998901818788" data-tel data-bind="telefon">+998 90 181 87 88</a>
       <div class="aloqa-links">
-        <a class="btn btn-olov" href="https://ig.me/m/superayiq" data-ig="dm"><svg class="i" aria-hidden="true"><use href="#i-ig"/></svg>Instagram’da yozish</a>
-        <a class="btn btn-chiziq" href="https://instagram.com/superayiq" data-ig="profile" data-bind="igName">@superayiq</a>
+        <a class="btn btn-olov" href="https://t.me/myflowadmin" data-tg="savol"><svg class="i" aria-hidden="true"><use href="#i-tg"/></svg><span>Telegram’da yozish</span></a>
+        <a class="btn btn-chiziq" data-kanal href="#" hidden><svg class="i" aria-hidden="true"><use href="#i-tg"/></svg><span>Telegram kanal</span></a>
+        <a class="btn btn-chiziq" href="https://instagram.com/superayiq" data-ig="profile"><svg class="i" aria-hidden="true"><use href="#i-ig"/></svg><span data-bind="igName">@superayiq</span></a>
       </div>
-      <p class="addr"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Manzil: Farg‘ona, Qirguli</p>
+      <p class="addr"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Farg‘ona, Qirguli, Ruxsor TV yonida</span></p>
+      </div>
+    <!-- Ariza kartasi: telefon va tugma. Ariza yuborilgach — shu yerda raqami va keyingi qadamlar. -->
+    <div class="bron" id="bron">
+      <div id="form-view">
+        <h3 class="bron-t">Raqam qoldiring, o‘zimiz bog‘lanamiz</h3>
+        <p class="hot" data-row="joylar" hidden><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><b data-bind="joylar"></b></p>
+        <form id="bron-form" novalidate onsubmit="return false">
+          <label class="field-label" for="phone">Telefon raqamingiz</label>
+          <div class="phone">
+            <span class="cc">+998</span>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="90 123 45 67" aria-invalid="false" aria-describedby="form-error">
+          </div>
+          <input type="text" id="hp" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p id="form-error" class="error" role="alert" hidden></p>
+          <button type="submit" class="btn-main" id="btn-bron"><span class="spinner" hidden></span><span>Menga qo‘ng‘iroq qiling</span></button>
+          <p class="fine"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><span>Menejer savollaringizga javob beradi va dars kunini kelishadi.</span></p>
+        </form>
+        <noscript><p class="error">Joy band qilish uchun brauzerda JavaScript yoqilgan bo‘lishi kerak. Yoki qo‘ng‘iroq qiling: +998 90 181 87 88</p></noscript>
+      </div>
+
+      <div id="done-view" hidden>
+        <div class="done-head">
+          <span class="done-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div>
+            <h2 id="t-done" class="done-title">Arizangiz qabul qilindi</h2>
+            <p class="done-sub"><span>Ariza raqami:</span> <b data-bind="code"></b></p>
+          </div>
+        </div>
+        <div class="ticket">
+          <div data-row="narx"><span data-bind="narxMyLabel">Birinchi oy</span><b data-bind="narxMy"></b></div>
+          <div><span>Telefon</span><b data-bind="phone"></b></div>
+        </div>
+        <ol class="keyin">
+          <li><b>Menejer bog‘lanadi.</b> <span>Ish vaqti:</span> <span data-bind="ishVaqti"></span>.</li>
+          <li data-when-bronmy="on"><b><span data-bind="bron"></span> <span>bron qilasiz.</span></b> <span>Shunda chegirmali narx sizda qoladi. Bu pul birinchi oy narxiga kiradi.</span></li>
+          <li><b>Farzandingiz darsga keladi.</b> <span data-bind="darsKunlari"></span>, <span data-bind="darsVaqti"></span>, Qirguli.</li>
+        </ol>
+        <a class="btn-tg" href="https://t.me/myflowadmin" data-tg="ariza"><svg class="i" aria-hidden="true"><use href="#i-tg"/></svg><span>Kutmasdan Telegram’da yozish</span></a>
+        <!-- Yosh — ariza yuborilgandan keyin va ixtiyoriy: birinchi ekranda faqat telefon. -->
+        <p class="field-label" id="age-label">Farzandingiz necha yoshda? <span class="opt">(ixtiyoriy)</span></p>
+        <div class="chips" id="age" role="group" aria-labelledby="age-label"></div>
+        <p class="fine" id="age-status" role="status" data-raw hidden></p>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- To‘lov: havola config.tolov (bot), narx config.aksiyalar bo‘yicha o‘zi almashadi. -->
+  <section class="blok" id="tolov" aria-labelledby="h-tolov">
+    <div class="wrap">
+      <div class="narx-panel">
+        <div>
+          <h2 id="h-tolov">Narx va to‘lov</h2>
+          <p class="narx-kurs"><span data-bind="narxLabel">Oyiga</span></p>
+          <p class="price-sum"><span class="num" data-bind="narxShownNum">600 000</span><span class="cur">so‘m</span></p>
+          <p class="price-note" data-when-offer="on" hidden><span>Oddiy narx</span> <span data-bind="narx"></span>. <span>Keyingi oylar ham shu narxda.</span></p>
+          <ul class="incl">
+            <li>Oyiga <span data-bind="darslar">8</span> ta dars, 90 daqiqadan</li>
+            <li>Guruhda <span data-bind="guruh">10</span> tagacha bola</li>
+            <li>Har hafta tanlov, qo‘shimcha to‘lovsiz</li>
+          </ul>
+        </div>
+        <div class="boshla" data-row="bron">
+          <h3><span>Boshlash uchun</span> <b data-bind="bron"></b></h3>
+          <ul class="incl">
+            <li>30 kunlik onlayn mashqlar</li>
+            <li>Markazda 1 ta sinov darsi</li>
+            <li data-when-bron="on" hidden><span>Bu pul birinchi oyga kiradi, qolgan</span> <span data-bind="qolgan"></span> <span>darsga kelganda to‘lanadi</span></li>
+          </ul>
+          <a class="btn-main" data-pay href="https://t.me/SuperIntellektBot"><svg class="i" aria-hidden="true"><use href="#i-card"/></svg><span>Payme orqali to‘lash</span></a>
+          <p class="fine"><span>Telegram bot ochiladi: «Start»ni bosing, farzandingiz ismi va yoshini yozing, keyin Payme’da to‘lang.</span></p>
+          <p class="narx-timer" data-when-offer="on" hidden><span>Chegirma tugashiga</span> <b class="t" role="timer" data-timer></b></p>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -488,18 +663,17 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 </footer>
 
 <div class="bar" id="cta" hidden>
-  <p class="bar-note">
-    <span class="dot" aria-hidden="true"></span>
-    <span data-when-offer="on" hidden>Chegirma tugashiga <b class="t" data-timer></b> qoldi</span>
-    <span data-when-offer="off" data-bind="joylar">Guruhda atigi 10 ta joy</span>
-  </p>
-  <button type="button" class="btn-main" data-go="bron"><span>Joy band qilish</span><span class="gain" data-bind="dMinus" data-when-offer="on">−20%</span></button>
+  <div class="bar-in">
+    <a class="btn-main" href="#tolov"><span>Kursga yozilish</span><span class="gain" data-bind="dMinus" data-when-offer="on" hidden></span></a>
+    <a class="bar-tg" href="https://t.me/myflowadmin" data-tg="savol" aria-label="Telegram’da yozish"><svg class="i" aria-hidden="true"><use href="#i-tg"/></svg></a>
+  </div>
 </div>
 
 <p id="live" class="sr-only" aria-live="polite"></p>
 
 <!-- ?v= меняйте при каждом изменении config.js, чтобы у родителей не осталась старая версия из кэша -->
-<script src="config.js?v=1"></script>
+<script src="config.js?v=3"></script>
+<script src="translit.js?v=2"></script>
 <script>
 /* SUPER AYIQ — superayiq.uz, bron sahifasi. Oddiy JavaScript, kutubxonalarsiz.
    Ota-ona faqat raqamini qoldiradi (yosh — ixtiyoriy, bron qilingandan keyin). */
@@ -513,6 +687,10 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
   const reduceMotion = Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   const TEL = String(C.telefon || '+998 90 181 87 88').trim();
   const TEL_HREF = 'tel:+' + TEL.replace(/\D/g, '');
+  const TG = String(C.telegram || '').trim().replace(/^@/, '');
+  const BRON = Math.max(0, Math.round(Number(C.bron) || 0)); // onlayn bron summasi, narxga kiradi
+  const PAY = String(C.tolov || '').trim(); // to‘lov havolasi (bot)
+  const KANAL = String(C.kanal || '').trim().replace(/^@/, ''); // kanal ochilmaguncha bo‘sh
   const IG = String(C.instagram || 'superayiq').trim().replace(/^@/, '');
 
   const $ = (sel, root) => (root || document).querySelector(sel);
@@ -528,6 +706,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
   }
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { saved = {}; }
+  if (DEMO) saved = {}; // demo: har ochilganda boshidan
   // foiz — ota-ona qaysi chegirma bilan bron qilgani.
   const state = { phone: '', age: '', code: '', sid: '', utm: {}, booked: false, foiz: null };
   Object.keys(state).forEach((k) => { if (saved[k] != null) state[k] = saved[k]; });
@@ -555,8 +734,8 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
   }
 
   // ---------- Formatlash ----------
-  const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-  const som = (n) => fmt(n) + ' so‘m';
+  const fmt = (n) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0');
+  const som = (n) => fmt(n) + '\u00a0so‘m';
   const narx = Number(C.narx) || 0;
   const withDisc = (p) => Math.round(narx * (100 - p) / 100 / 1000) * 1000; // p% chegirma bilan birinchi oy
   const phoneDigits = (v) => {
@@ -573,7 +752,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
   // Sana — 'YYYY-MM-DD' (Toshkent vaqti bilan yarim tun, UTC+5) yoki 'YYYY-MM-DD HH:MM'.
   const MONTHS = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'];
   const pad2 = (n) => (n < 10 ? '0' : '') + n;
-  function parseUntil(raw) {
+  function parseUntil(raw, label) {
     const m = /^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?$/.exec(String(raw || '').trim());
     if (!m || +m[2] < 1 || +m[2] > 12) return null;
     const hh = +(m[4] || 0);
@@ -581,12 +760,12 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     const day = (+m[3]) + '-' + MONTHS[+m[2] - 1];
     return {
       at: Date.UTC(+m[1], +m[2] - 1, +m[3], hh, mm) - 5 * 3600 * 1000,
-      label: (hh || mm) ? day + ' soat ' + pad2(hh) + ':' + pad2(mm) + ' gacha' : day + 'gacha',
+      label: label ? label : (hh || mm) ? day + ' soat ' + pad2(hh) + ':' + pad2(mm) + ' gacha' : day + 'gacha',
     };
   }
   const OFFERS = (Array.isArray(C.aksiyalar) ? C.aksiyalar : [])
     .map((o) => {
-      const until = parseUntil(o && o.gacha);
+      const until = parseUntil(o && o.gacha, o && o.yozuv);
       const foiz = Math.round(Number(o && o.chegirma) || 0);
       return until && foiz > 0 && foiz < 100 ? { at: until.at, label: until.label, foiz: foiz } : null;
     })
@@ -602,6 +781,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     if (ms <= 0) return '';
     const s = Math.floor(ms / 1000);
     const days = Math.floor(s / 86400);
+    if (days >= 3) return days + ' kun'; // soniyalar faqat oxirgi 3 kunda
     return (days ? days + ' kun ' : '') + pad2(Math.floor(s % 86400 / 3600)) + ':' + pad2(Math.floor(s % 3600 / 60)) + ':' + pad2(s % 60);
   }
 
@@ -612,38 +792,78 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     return String((C.mavsumlar && C.mavsumlar[key]) || '').trim();
   })();
 
+  // ---------- Lotin / kirill ----------
+  const TIL_KEY = 'superayiq-til';
+  let kirill = false;
+  try { kirill = localStorage.getItem(TIL_KEY) === 'kr'; } catch (e) { /* xotira yo‘q */ }
+  const L = (text) => (kirill && window.toCyrillic ? window.toCyrillic(text) : String(text));
+  const asl = new Map(); // o‘zgarmas matn bo‘laklari: tugun → lotincha asli
+  const RAW = '[data-bind],[data-timer],[data-raw],script,style,noscript,#age,#form-error,#live';
+  function collectText() {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      if (n.data.trim() && !n.parentElement.closest(RAW)) asl.set(n, n.data);
+    }
+  }
+  function applyTil() {
+    document.documentElement.lang = kirill ? 'uz-Cyrl' : 'uz';
+    asl.forEach((text, node) => { node.data = L(text); });
+    $('#til').textContent = kirill ? 'Lotin' : 'Кирилл';
+    bindAll();
+    if (state.booked) renderAges();
+  }
+
   function bindAll() {
-    const joylar = freeSeats > 0 ? 'Qoldi atigi ' + freeSeats + ' ta joy' : (groupSize ? 'Guruhda atigi ' + groupSize + ' ta joy' : '');
+    const joylar = freeSeats > 0 ? 'Qoldi ' + freeSeats + ' ta joy' : '';
     const p = offer ? offer.foiz : 0; // hozirgi chegirma
-    const mine = state.booked ? (state.foiz == null ? 20 : Number(state.foiz) || 0) : p; // ota-ona bronidagi chegirma
+    const mine = state.booked ? (state.foiz == null ? 20 : Number(state.foiz) || 0) : p; // ota-ona arizasidagi chegirma
+    const shown = p ? withDisc(p) : narx;
+    const darslar = Math.floor(Number(C.darslar) || 0);
     const values = {
       narx: narx ? som(narx) : '',
-      narxShown: narx ? som(p ? withDisc(p) : narx) : '',
-      narxShownNum: narx ? fmt(p ? withDisc(p) : narx) : '',
+      narxShown: narx ? som(shown) : '',
+      narxShownNum: narx ? fmt(shown) : '',
       narxOld: narx ? fmt(narx) : '',
-      narxLabel: p ? 'Birinchi oy · chegirma ' + offer.label : 'Oyiga',
+      narxLabel: p ? 'Birinchi oy, ' + offer.label : 'Oyiga',
+      muddat: p ? offer.label : '',
       narxMy: narx ? som(mine ? withDisc(mine) : narx) : '',
       narxMyLabel: mine ? 'Birinchi oy' : 'Oyiga',
+      bron: BRON ? som(BRON) : '',
+      qolgan: narx && BRON ? som(shown - BRON) : '',
+      darsNarxi: narx && darslar ? som(shown / darslar) : '',
+      darslar: darslar || '',
+      guruh: groupSize || '',
+      darsKunlari: C.darsKunlari || '',
+      darsVaqti: C.darsVaqti || '',
       ishVaqti: C.ishVaqti || '',
       telefon: TEL,
       igName: '@' + IG,
-      dMax: p + '%',
       dMinus: '−' + p + '%',
-      dMy: mine + '%',
       phone: state.phone ? '+998 ' + phoneFmt(state.phone) : '',
       code: state.code ? '№ ' + state.code : '',
       joylar: joylar,
-      lenta: (joylar ? joylar + ' · ' : '') + 'hozir qo‘shilish mumkin',
     };
     $$('[data-bind]').forEach((el) => {
-      const v = values[el.dataset.bind];
-      if (v !== undefined) el.textContent = v;
+      const k = el.dataset.bind;
+      const v = values[k];
+      if (v !== undefined) el.textContent = k === 'code' || k === 'igName' ? v : L(v);
     });
     $$('[data-row]').forEach((el) => { el.hidden = !values[el.dataset.row]; });
     $$('[data-when-offer]').forEach((el) => { el.hidden = (el.dataset.whenOffer === 'on') !== Boolean(offer); });
-    $$('[data-when-mine]').forEach((el) => { el.hidden = (el.dataset.whenMine === 'on') !== Boolean(mine); });
+    // Bron sharti — faqat chegirma amal qilganda va config.bron ko‘rsatilganda.
+    $$('[data-when-bron]').forEach((el) => { el.hidden = !(offer && BRON); });
+    $$('[data-when-bronmy]').forEach((el) => { el.hidden = !(mine && BRON); });
+    $$('[data-map]').forEach((a) => { a.hidden = !C.xarita; if (C.xarita) a.href = C.xarita; });
+    $$('[data-tg]').forEach((a) => {
+      a.hidden = !TG;
+      const text = a.dataset.tg === 'ariza' && state.code
+        ? 'Assalomu alaykum! Saytda ariza qoldirdim, № ' + state.code + '. Joy band qilmoqchiman.'
+        : 'Assalomu alaykum! Saytdan yozyapman, kurs haqida bilmoqchiman.';
+      a.href = 'https://t.me/' + encodeURIComponent(TG) + '?text=' + encodeURIComponent(L(text));
+    });
     $$('[data-tel]').forEach((a) => { a.href = TEL_HREF; });
-    $$('[data-ig="dm"]').forEach((a) => { a.href = 'https://ig.me/m/' + encodeURIComponent(IG); });
+    $$('[data-pay]').forEach((a) => { a.hidden = !PAY; if (PAY) a.href = PAY; });
+    $$('[data-kanal]').forEach((a) => { a.hidden = !KANAL; if (KANAL) a.href = 'https://t.me/' + encodeURIComponent(KANAL); });
     $$('[data-ig="profile"]').forEach((a) => { a.href = 'https://instagram.com/' + encodeURIComponent(IG); });
   }
 
@@ -663,10 +883,9 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     bronBtn.disabled = on;
     bronBtn.setAttribute('aria-busy', on ? 'true' : 'false');
     $('.spinner', bronBtn).hidden = !on;
-    $('.gain', bronBtn).hidden = on || !offer;
   }
   function showError(msg, withTel) {
-    formErr.textContent = msg;
+    formErr.textContent = L(msg);
     if (msg && withTel) {
       const a = document.createElement('a');
       a.href = TEL_HREF;
@@ -750,19 +969,19 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     save();
     ageStatus.hidden = false;
     if (v === sentAge) {
-      ageStatus.textContent = 'Saqlandi ✓';
+      ageStatus.textContent = L('Saqlandi ✓');
       return;
     }
     ageBusy = true;
     $$('[data-age]', ageBox).forEach((b) => { b.disabled = true; });
-    ageStatus.textContent = 'Saqlanmoqda…';
+    ageStatus.textContent = L('Saqlanmoqda…');
     try {
       // Shu raqam bilan qayta bron faqat yoshni lid kartasiga yozadi (xabarlar takrorlanmaydi).
       await api('bron', { yosh: v, mavsum: season });
       sentAge = v;
-      ageStatus.textContent = 'Rahmat! Saqlandi ✓';
+      ageStatus.textContent = L('Rahmat! Saqlandi ✓');
     } catch (err) {
-      ageStatus.textContent = 'Saqlab bo‘lmadi — menejer qo‘ng‘iroqda so‘raydi.';
+      ageStatus.textContent = L('Saqlab bo‘lmadi — menejer qo‘ng‘iroqda so‘raydi.');
     } finally {
       ageBusy = false;
       $$('[data-age]', ageBox).forEach((b) => { b.disabled = false; });
@@ -776,32 +995,24 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     renderAges();
     updateBar();
     if (!fresh) return;
-    live.textContent = 'Joy band qilindi' + (state.foiz ? '. Chegirmangiz ' + state.foiz + '%' : '');
+    live.textContent = L('Arizangiz qabul qilindi');
     try { card.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' }); } catch (e) { card.scrollIntoView(true); }
     const h = $('#t-done');
     h.setAttribute('tabindex', '-1');
     try { h.focus({ preventScroll: true }); } catch (e) { /* muhim emas */ }
   }
 
-  // ---------- Pastki tugma: bron kartasi ekrandan chiqqanda ko‘rinadi ----------
+  // ---------- Pastki tugma: birinchi ekran va to‘lov bo‘limi orasida ko‘rinadi ----------
   const bar = $('#cta');
-  let cardInView = true;
-  function updateBar() { bar.hidden = state.booked || cardInView; }
+  const seen = new Map([[$('#hero-cta'), true], [$('#tolov'), false]]); // shu ikkalasi ko‘rinsa, tugma kerak emas
+  function updateBar() { bar.hidden = Array.from(seen.values()).some(Boolean); }
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver((entries) => {
-      cardInView = entries[entries.length - 1].isIntersecting;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => seen.set(e.target, e.isIntersecting));
       updateBar();
-    }, { threshold: 0.2 }).observe(card);
+    }, { threshold: 0.05 });
+    seen.forEach((v, el) => io.observe(el));
   }
-  // Pastdagi «Joy band qilish» tugmalari: kartaga; raqam yozilgan bo‘lsa — darhol bron, aks holda — raqam maydoni.
-  function toForm() {
-    try { card.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' }); } catch (e) { card.scrollIntoView(true); }
-    if (state.booked) return;
-    if (phoneOk(phoneDigits(phoneInput.value))) submitBron();
-    else focusPhone();
-  }
-  $$('[data-go="bron"]').forEach((b) => b.addEventListener('click', toForm));
-
   // ---------- Server ----------
   function demoCode() {
     const abc = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
@@ -848,7 +1059,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     /* eslint-disable */
     !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
     /* eslint-enable */
-    // Avtomatik hodisalar (tugma bosishlar, sahifa ma’lumotlari) o‘chiq — faqat PageView, ViewContent, Lead, Schedule.
+    // Avtomatik hodisalar (tugma bosishlar, sahifa ma’lumotlari) o‘chiq — faqat PageView, ViewContent, Lead, Schedule, Contact.
     window.fbq('set', 'autoConfig', false, id);
     window.fbq('init', id);
     window.fbq('track', 'PageView');
@@ -859,10 +1070,36 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
     } catch (e) { /* piksel majburiy emas */ }
   }
 
+  // Kim yozgani yoki qo‘ng‘iroq qilgani ham reklama hisobotida ko‘rinsin (faqat bosilgani, ma’lumotsiz).
+  document.addEventListener('click', (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('[data-tg],[data-tel],[data-ig]') : null;
+    if (a) track('Contact', { content_name: a.hasAttribute('data-tg') ? 'telegram' : a.hasAttribute('data-tel') ? 'telefon' : 'instagram' });
+  });
+  // To‘lovga o‘tgani: reklama hisobotida alohida ko‘rinadi.
+  document.addEventListener('click', (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('[data-pay]') : null;
+    if (a) track('InitiateCheckout', { content_name: 'bot', value: BRON, currency: 'UZS' });
+  });
+  $('#til').addEventListener('click', () => {
+    kirill = !kirill;
+    try { localStorage.setItem(TIL_KEY, kirill ? 'kr' : 'lt'); } catch (e) { /* xotira yo‘q */ }
+    applyTil();
+    tick();
+  });
+
+  // ---------- Darsdan video (config.video bo‘sh bo‘lsa, ko‘rinmaydi) ----------
+  if (C.video) {
+    const v = $('[data-video] video');
+    v.poster = C.videoMuqova || '';
+    v.src = C.video;
+    $('[data-video]').hidden = false;
+  }
+
   // ---------- Ishga tushirish ----------
   if (DEMO) $('#demo').hidden = false; // arizalar yuborilmaydi (demo: true yoki endpoint yo‘q) — darhol ko‘rinadi
   initPixel();
-  bindAll();
+  collectText();
+  applyTil();
   // Taymer: soniyada bir marta. Chegirma sanasi kelganda sahifa o‘zi keyingi chegirmaga
   // (yoki chegirmasiz narxga) o‘tadi, hatto ota-ona sahifani ochiq tutsa ham.
   function tick() {
@@ -872,7 +1109,7 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
       bindAll();
     }
     const t = timeLeft();
-    if (t) $$('[data-timer]').forEach((el) => { el.textContent = t; });
+    if (t) $$('[data-timer]').forEach((el) => { el.textContent = L(t); });
   }
   tick();
   if (OFFERS.length) setInterval(tick, 1000);
