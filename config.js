@@ -52,7 +52,7 @@ window.SAYT_CONFIG = {
 
   // Контакты. telegram — имя аккаунта без @ («SUPER AYIQ KIDS BLOG»); пусто — кнопки Telegram не показываются.
   telefon: '+998 90 181 87 88',
-  telegram: 'myflowadmin',
+  telegram: 'superayiq_admin',
   instagram: 'superayiq',
 
   // Карта: здание Ruxsor TV, ориентир курса. Пусто — кнопка карты не показывается.
