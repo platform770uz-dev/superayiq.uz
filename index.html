@@ -88,6 +88,10 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .brand img{height:38px;width:auto}
 .top-r{display:flex;align-items:center;gap:10px}
 .til{height:40px;padding:0 14px;border:1px solid rgba(185,207,240,.3);border-radius:999px;background:none;cursor:pointer;font:600 14px/1 var(--text);color:var(--muz)}
+.top-kanal{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:40px;padding:0 14px;border-radius:999px;font:600 14px/1 var(--text);white-space:nowrap;text-decoration:none;color:#fff;background:#1C7FC4}
+.top-kanal:hover{background:#2590D9}
+.top-kanal .i{width:18px;height:18px}
+.tor{display:none}
 .til:hover{border-color:var(--muz-2);color:#fff}
 .top-tel{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;min-height:44px;padding:0;font:600 15px/1 var(--text);text-decoration:none;color:var(--muz);font-variant-numeric:tabular-nums;white-space:nowrap}
 .top-tel .i{width:22px;height:22px;color:var(--olov)}
@@ -315,8 +319,10 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 /* kirillda sarlavha shrifti yo‘q (Archivo Black faqat lotin) — tizimning qalin shrifti */
 html[lang="uz-Cyrl"]{--display:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;--text:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
 html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.boshla h3 b,.faktlar b,.manzil b,.num,.cur,.narx-v strong,.pill,.done-title,.gain){font-weight:800}
-@media (max-width:519px){.top-tel span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.top-tel{border:1px solid rgba(255,122,0,.5);border-radius:50%}}
+@media (max-width:719px){.keng{display:none}.tor{display:inline}}
+@media (max-width:519px){.top-r{gap:7px}.til{width:44px;height:44px;padding:0;border-radius:50%}.top-kanal{height:44px;padding:0 12px 0 10px}.top-tel span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.top-tel{border:1px solid rgba(255,122,0,.5);border-radius:50%}}
 
+@media (max-width:344px){.top-kanal{width:44px;padding:0}.top-kanal span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 /* planshet va kompyuter */
 @media (min-width:600px){
   .kartalar{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -421,7 +427,8 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
   <div class="wrap top-in">
     <a class="brand" href="./" aria-label="SUPER AYIQ — bosh sahifa"><img src="logo-dark.svg" alt="SUPER AYIQ" width="133" height="52"></a>
     <div class="top-r">
-      <button type="button" class="til" id="til" data-raw>Кирилл</button>
+      <a class="top-kanal" data-kanal href="#" hidden aria-label="Telegram kanal: darslar portfoliosi"><svg class="i" aria-hidden="true"><use href="#i-tg"/></svg><span class="keng">Darslar portfoliosi</span><span class="tor">Portfolio</span></a>
+      <button type="button" class="til" id="til" data-raw aria-label="Кириллча / Lotincha"><span class="keng">Кирилл</span><span class="tor">Кр</span></button>
       <a class="top-tel" href="tel:+998901818788" data-tel aria-label="Qo‘ng‘iroq qilish"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span data-bind="telefon">+998 90 181 87 88</span></a>
     </div>
   </div>
@@ -806,7 +813,8 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
   function applyTil() {
     document.documentElement.lang = kirill ? 'uz-Cyrl' : 'uz';
     asl.forEach((text, node) => { node.data = L(text); });
-    $('#til').textContent = kirill ? 'Lotin' : 'Кирилл';
+    $('#til .keng').textContent = kirill ? 'Lotin' : 'Кирилл';
+    $('#til .tor').textContent = kirill ? 'Lat' : 'Кр';
     bindAll();
     if (state.booked) renderAges();
   }
