@@ -12,7 +12,7 @@
 <meta property="og:locale" content="uz_UZ">
 <meta property="og:site_name" content="SUPER AYIQ">
 <meta property="og:title" content="SUPER AYIQ — yosh blogerlar akademiyasi, Farg‘ona">
-<meta property="og:description" content="Dars xonasi, darslardan suratlar va video, narx va to‘lov. 7–15 yosh, Qirguli, shanba va yakshanba 15:30.">
+<meta property="og:description" content="Darslardan suratlar, manzil, narx va to‘lov. 7–15 yosh, Qirguli, shanba va yakshanba 15:30.">
 <meta property="og:image" content="https://superayiq.uz/og-3.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -197,10 +197,11 @@ h1,h2,h3,p,ol,ul,figure{margin:0}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .hero-cta .btn{min-height:54px;flex:1 1 auto;padding:0 20px}
 /* markaz suratlari */
-.xona{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
-.xona figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1;background:var(--tun)}
-.xona figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.xona{display:grid;gap:12px;margin-top:20px}
+.xona figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;background:var(--tun)}
 .xona img{width:100%;height:100%;object-fit:cover}
+.xona .manzil{margin:0}
+.manzil span span{display:inline;margin:0}
 /* dars bosqichlari */
 .qism{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;counter-reset:d}
 .qism li{counter-increment:d;position:relative}
@@ -323,12 +324,13 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
 }
 @media (min-width:720px){
   .bar{display:none}
-  .xona{grid-template-columns:1.33fr 1fr 1.33fr;gap:16px}
-  .xona figure,.xona figure:first-child{grid-column:auto;aspect-ratio:auto;height:clamp(220px,27vw,330px)}
+  .xona{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+  .xona .manzil{flex-direction:column;align-items:flex-start;justify-content:center;padding:28px}
+  .xona .manzil .btn{flex:none}
   .qism{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
   .jonli{grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:center}
   .jonli:has(.ekran[hidden]){grid-template-columns:minmax(0,1fr)}
-  .jonli:has(.ekran[hidden]) .kadrlar{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .jonli:has(.ekran[hidden]) .kadrlar{grid-template-columns:repeat(3,minmax(0,1fr));max-width:900px;margin:0 auto}
   .jonli:has(.ekran[hidden]) .btn-tgk{width:auto;padding:0 32px;margin:20px auto 0;display:flex;max-width:420px}
   .kadrlar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0;padding:0;overflow:visible}
 }
@@ -450,12 +452,13 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
 
   <section class="blok" id="xona" aria-labelledby="h-xona">
     <div class="wrap">
-      <h2 id="h-xona">Farzandingiz shu yerda o‘qiydi</h2>
-      <p class="intro">Darslar Qirgulida, Ruxsor TV yonidagi markazda o‘tadi.</p>
+      <h2 id="h-xona">Bizni qanday topasiz</h2>
       <div class="xona">
-        <figure><img src="img/xona.webp" width="777" height="583" loading="lazy" decoding="async" alt="Dars xonasi: uzun stol, kompyuter, bolalar yozma mashq bajarmoqda"><figcaption>Dars xonasi</figcaption></figure>
-        <figure><img src="img/xona-stol.webp" width="640" height="640" loading="lazy" decoding="async" alt="Ikki o‘quvchi qiz stolda yozma mashq bajarmoqda"><figcaption>Yozma mashq stoli</figcaption></figure>
-        <figure><img src="img/markaz-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Hovlida intervyu: boshlovchi va o‘quvchi bola"><figcaption>Hovli: suratga olish joyi</figcaption></figure>
+        <figure><img src="img/markaz-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Hovlida intervyu: boshlovchi va o‘quvchi bola"><figcaption>Hovlimizda intervyu mashqi</figcaption></figure>
+        <div class="manzil">
+          <div><b>Farg‘ona, Qirguli</b><span>Mo‘ljal: Ruxsor TV yonida</span><span><span data-bind="darsKunlari"></span>, <span data-bind="darsVaqti"></span></span></div>
+          <a class="btn btn-chiziq" data-map href="#" hidden><svg class="i" aria-hidden="true"><use href="#i-map"/></svg><span>Xaritada ko‘rish</span></a>
+        </div>
       </div>
     </div>
   </section>
@@ -468,7 +471,7 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
         <li><img src="img/yozma-topshiriq.webp" width="480" height="640" loading="lazy" decoding="async" alt="O‘quvchi qiz daftarga yozmoqda" style="--pos:45% 40%"><h3>Uy vazifasi</h3><p>Birga ko‘rib chiqamiz, har bir bola aniq maslahat oladi.</p></li>
         <li><img src="img/doska.webp" width="560" height="702" loading="lazy" decoding="async" alt="O‘quvchi doskada tenglama yechmoqda" style="--pos:30% 60%"><h3>Matematika</h3><p>Bloger hayotidan misollar va maktab mavzulari.</p></li>
         <li><img src="img/kamera.webp" width="560" height="747" loading="lazy" decoding="async" alt="O‘quvchi qiz kamera oldida gapirmoqda" style="--pos:50% 20%"><h3>Kamera oldida</h3><p>Mavzuni bolalar o‘zi tanlaydi, birga video olamiz.</p></li>
-        <li><img src="img/mikrofon.webp" width="528" height="703" loading="lazy" decoding="async" alt="O‘quvchi mikrofon bilan gapirmoqda" style="--pos:50% 40%"><h3>Taqdimot</h3><p>O‘z ishini ko‘rsatadi va uni sotishni mashq qiladi.</p></li>
+        <li><img src="img/kurtka.webp" width="520" height="693" loading="lazy" decoding="async" alt="O‘quvchi kamera oldida gapirmoqda" style="--pos:50% 20%"><h3>Taqdimot</h3><p>O‘z ishini ko‘rsatadi va uni sotishni mashq qiladi.</p></li>
       </ol>
     </div>
   </section>
@@ -483,7 +486,6 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
         <div class="jonli-r">
           <div class="kadrlar" tabindex="0" role="group" aria-label="Darslardan suratlar">
             <figure><img src="img/tez-aytish.webp" width="480" height="640" loading="lazy" decoding="async" alt="O‘quvchi telefondan tez aytishni o‘qimoqda" style="--pos:50% 25%"><figcaption>Tez aytish</figcaption></figure>
-            <figure><img src="img/kurtka.webp" width="520" height="693" loading="lazy" decoding="async" alt="O‘quvchi kamera oldida o‘zini tanishtirmoqda" style="--pos:50% 20%"><figcaption>Kamera mashqi</figcaption></figure>
             <figure><img src="img/dars.webp" width="480" height="640" loading="lazy" decoding="async" alt="O‘quvchi darsda telefonda ishlamoqda" style="--pos:50% 25%"><figcaption>Montaj telefonda</figcaption></figure>
             <figure><img src="img/jilet.webp" width="520" height="693" loading="lazy" decoding="async" alt="O‘quvchi mikrofon bilan matn aytmoqda" style="--pos:50% 15%"><figcaption>Matnni aytish</figcaption></figure>
           </div>
@@ -520,17 +522,13 @@ html[lang="uz-Cyrl"] :is(h1,.blok h2,.karta h3,.qism h3,.bron-t,.boshla h3,.bosh
 
   <section class="blok" id="format" aria-labelledby="h-format">
     <div class="wrap">
-      <h2 id="h-format">Darslar qachon va qayerda</h2>
+      <h2 id="h-format">Darslar jadvali</h2>
       <ul class="faktlar">
         <li><b data-bind="darsVaqti">15:30</b><span data-bind="darsKunlari">Shanba va yakshanba</span></li>
         <li><b>90 daqiqa</b><span>har bir dars, oyiga <span data-bind="darslar">8</span> ta</span></li>
         <li><b><span data-bind="guruh">10</span> tagacha</b><span>bola bir guruhda</span></li>
         <li><b>Jonli dars</b><span>markazda, tengdoshlari bilan</span></li>
       </ul>
-      <div class="manzil">
-        <div><b>Farg‘ona, Qirguli</b><span>Mo‘ljal: Ruxsor TV yonida</span></div>
-        <a class="btn btn-chiziq" data-map href="#" hidden><svg class="i" aria-hidden="true"><use href="#i-map"/></svg><span>Xaritada ko‘rish</span></a>
-      </div>
     </div>
   </section>
 
